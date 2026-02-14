@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Status Dashboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="login-overlay" class="login-overlay hidden">
+    <div class="login-box">
+      <h2>Site Status Dashboard</h2>
+      <form id="login-form">
+        <input type="password" id="password-input" placeholder="Enter password" required>
+        <button type="submit">Login</button>
+      </form>
+      <div id="login-error" class="login-error"></div>
+    </div>
+  </div>
+
+  <div class="dashboard">
+    <header>
+      <h1>Site Status Dashboard</h1>
+      <span id="last-updated">Last checked: --</span>
+      <div class="header-actions">
+        <button id="refresh-btn" onclick="refreshStatus()">Refresh</button>
+        <button id="export-btn" onclick="exportReport()">Export</button>
+        <button id="theme-toggle" onclick="toggleTheme()"></button>
+        <button id="logout-btn" onclick="logout()">Logout</button>
+      </div>
+    </header>
+    <div id="sites-container" class="sites-container">
+      <div class="loading">Loading...</div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

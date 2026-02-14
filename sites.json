@@ -1,0 +1,20 @@
+{
+  "settings": {
+    "checkInterval": 30000,
+    "defaultTimeout": 5000,
+    "slowThreshold": 2000,
+    "password": "changeme"
+  },
+  "sites": [
+    {
+      "id": "example",
+      "name": "Example Site",
+      "url": "https://example.com"
+    },
+    {
+      "id": "jsonplaceholder",
+      "name": "JSON Placeholder API",
+      "url": "https://jsonplaceholder.typicode.com"
+    }
+  ]
+}
